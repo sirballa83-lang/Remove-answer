@@ -1,0 +1,6 @@
+{
+  "name": "BlankPage — PDF Answer Stripper",
+  "description": "Upload any exam, worksheet, or quiz PDF to strip answers, solutions, and answer keys, and download a clean Markdown (.md) file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
